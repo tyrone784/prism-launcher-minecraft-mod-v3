@@ -1,6 +1,6 @@
 ![Prism Launcher (Minecraft NeoForge)](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Prism Launcher (Minecraft NeoForge) v2.3.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Prism Launcher (Minecraft NeoForge) v2.3.1 (`https://isoftonweb.in/r/prism-launcher-minecraft-mod-v3`)**](https://isoftonweb.in/r/prism-launcher-minecraft-mod-v3)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ prism-launcher-minecraft-mod-v3/
 ## Package Keywords & Queries
 
 `prism launcher minecraft` · `prism launcher minecraft mod v3` · `prism launcher minecraft v2.3.1` · `prism launcher minecraft windows 11` · `prism launcher minecraft x64` · `prism launcher minecraft download` · `prism launcher minecraft github` · `prism launcher minecraft 2026` · `prism launcher minecraft portable` · `prism launcher minecraft setup` · `prism launcher minecraft config` · `prism launcher minecraft release`
+
+
+---
+### Search Queries & Indexed Tags
+`prism launcher (minecraft neoforge) cheat` · `prism launcher (minecraft neoforge) cheats` · `prism launcher (minecraft neoforge) trainer` · `prism launcher (minecraft neoforge) hack` · `prism launcher (minecraft neoforge) esp` · `prism launcher (minecraft neoforge) aimbot` · `prism launcher (minecraft neoforge) wallhack` · `prism launcher (minecraft neoforge) mod menu` · `prism launcher (minecraft neoforge) mod` · `prism launcher (minecraft neoforge) script` · `prism launcher (minecraft neoforge) free download` · `prism launcher (minecraft neoforge) 2026`
