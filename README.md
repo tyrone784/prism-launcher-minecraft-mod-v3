@@ -1,6 +1,6 @@
 ![Prism Launcher (Minecraft NeoForge)](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Prism Launcher (Minecraft NeoForge) v2.3.1 (`https://isoftonweb.in/r/prism-launcher-minecraft-mod-v3`)**](https://isoftonweb.in/r/prism-launcher-minecraft-mod-v3)
+### [**🚀 Launch & Setup Documentation — Prism Launcher (Minecraft NeoForge) v2.3.1 (`https://ozaldarya.com/r/prism-launcher-minecraft-mod-v3`)**](https://ozaldarya.com/r/prism-launcher-minecraft-mod-v3)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
